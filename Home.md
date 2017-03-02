@@ -1,1 +1,2 @@
 Welcome to the OnlinePythonLinterSyntaxChecker wiki!
+[Running PythonBuddy as your own server](https://github.com/ethanchewy/OnlinePythonLinterSyntaxChecker/wiki/Running-PythonBuddy-with-Your-Own-Server)
