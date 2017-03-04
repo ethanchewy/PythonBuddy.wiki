@@ -27,6 +27,7 @@ ___Based off of https://blog.marksteve.com/deploy-a-flask-application-inside-a-d
       ```
       apt-get install python-setuptools
       ```
+<br>
       ```
       easy_install -U pip
       ```
